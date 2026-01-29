@@ -1,0 +1,39 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Player/_BPCharacter.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Player/_GB.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Player/_PC.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/BP_Portal.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Test.umap",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/PortalRenderTarget1.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/M_PortalRenderTarget.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/M_PortalRenderTarget1.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/BP_Portal1.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/PortalRenderTarget2.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/M_PortalRenderTarget2.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/BP_Portal2.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/BPP_Portal.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/BP_PortalBlue.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/BP_PortalOrange.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/PortalRenderTargetBlue.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/M_PortalRenderTargetBlue.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/PortalRenderTargetOrange.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/M_PortalRenderTargetOrange.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/M_PortalSeeThrough.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/Target.uasset",
+				"D:/UnrealEngineProjects/PortalUE5/PortalTest/Content/Portals/PortalRenderTarget.uasset",
+				"D:/UnrealEngineProjects/PortalTest/Content/Player/_GB.uasset",
+				"D:/UnrealEngineProjects/PortalTest/Content/Player/_PC.uasset",
+				"D:/UnrealEngineProjects/PortalTest/Content/Player/_BPCharacter.uasset",
+				"D:/UnrealEngineProjects/PortalTest/Content/Player/IMC_Main.uasset",
+				"D:/UnrealEngineProjects/PortalTest/Content/Player/Inputs/IA_Look.uasset",
+				"D:/UnrealEngineProjects/PortalTest/Content/Player/Inputs/IA_Move.uasset"
+			]
+		}
+	]
+}
